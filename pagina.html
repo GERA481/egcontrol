@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EG CONTROL | Seguridad Satelital Pro (Orange Edition)</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <style>
+        :root {
+            --primary-orange: #FF6600;
+            --dark-orange: #CC5200;
+            --black-bg: #000000;
+            --dark-gray-bg: #1a1a1a;
+            --text-light: #ffffff;
+            --text-gray: #a0a0a0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--black-bg);
+            color: var(--text-light);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.9) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 102, 0, 0.2);
+        }
+
+        .navbar-brand, .nav-link {
+            color: var(--text-light) !important;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-orange) !important;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.95) 0%, rgba(204, 82, 0, 0.3) 100%), 
+                        url('imagen2jpg.jpeg');
+            background-size: cover;
+            background-position: left;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-weight: 800;
+            font-size: 4rem;
+            letter-spacing: -2px;
+        }
+
+        .text-orange-glow {
+            color: var(--primary-orange);
+            text-shadow: 0 0 15px rgba(255, 102, 0, 0.5);
+        }
+
+        .btn-orange-lg {
+            background-color: var(--primary-orange);
+            color: white;
+            font-weight: 700;
+            border-radius: 50px;
+            padding: 15px 35px;
+            transition: 0.3s;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        #mision {
+            background-color: var(--dark-gray-bg);
+            padding: 100px 0;
+        }
+
+        .card-mission {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 102, 0, 0.1);
+        }
+
+        .service-card {
+            background: var(--dark-gray-bg);
+            border-radius: 20px;
+            padding: 40px;
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            border: 2px solid var(--primary-orange);
+        }
+
+        .service-card i {
+            font-size: 3.5rem;
+            color: var(--primary-orange);
+            margin-bottom: 25px;
+        }
+
+        .inventory-section {
+            background-color: var(--dark-gray-bg);
+            padding: 100px 0;
+        }
+
+        .product-card {
+            background: var(--black-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            border-color: var(--primary-orange);
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            height: 220px;
+            object-fit: cover;
+            filter: sepia(30%) brightness(70%);
+        }
+
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            width: 65px;
+            height: 65px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            color: white;
+            z-index: 100;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .section-title-sep {
+            background-color: var(--primary-orange);
+            width: 80px;
+            height: 4px;
+            margin: 20px auto 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                <span style="color: var(--primary-orange);">EG</span> CONTROL
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#mision">Empresa</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#plataformas">Plataformas</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 animate__animated animate__fadeInLeft">
+                    <span class="badge rounded-pill mb-3 px-3 py-2 text-uppercase fw-bold" style="background-color: var(--primary-orange);">Rastreo Satelital</span>
+                    <h1 class="mb-4">Seguridad total,<span class="text-orange-glow"> Control</span> absoluto.</h1>
+                    <p class="lead mb-5 fs-5" style="color: var(--text-gray);">La tranquilidad de saber dónde está tu vehículo en todo momento, con el respaldo experto de EG CONTROL.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/593984400410?text=Hola,%20quiero%20cotizar%20un%20equipo%20de%20rastreo" class="btn-orange-lg" target="_blank">Contacto</a>
+                        <a href="#servicios" class="btn btn-outline-light btn-lg px-4 rounded-pill">Nuestros Servicios</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mision">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-md-6">
+                    <img src="imagen3jpg.jpeg" class="img-fluid rounded-4 shadow-lg" alt="Empresa EG Control" style="filter: brightness(70%); border: 2px solid rgba(255,102,0,0.2);">
+                </div>
+                <div class="col-md-6">
+                    <h6 class="text-uppercase fw-bold" style="color: var(--primary-orange);">Líderes en Tecnología</h6>
+                    <h2 class="display-5 fw-bold mb-4">Sobre EG CONTROL</h2>
+                    <p style="color: var(--text-gray);" class="mb-4">Somos pioneros en la integración de sistemas avanzados de geolocalización, dedicados a proporcionar una capa de seguridad inteligente.</p>
+                    
+                    <div class="card card-mission rounded-3 p-3 mb-3">
+                        <h5 class="fw-bold text-white"><i class="bi bi-bullseye me-2" style="color: var(--primary-orange);"></i> Nuestra Misión</h5>
+                        <p class="small mb-0" style="color: var(--text-gray);">Ofrecer soluciones viables y confiables en rastreo satelital para vehículos brindando una información eficaz, pensando siempre en el cuidado del patrimonio de nuestros clientes.</p>
+                    </div>
+                    <div class="card card-mission rounded-3 p-3">
+                        <h5 class="fw-bold text-white"><i class="bi bi-eye me-2" style="color: var(--primary-orange);"></i> Nuestra Visión</h5>
+                        <p class="small mb-0" style="color: var(--text-gray);">Consolidarnos en el mercado Nacional como marca líder, brindando un servicio de calidad y calidez, pensando en el bienestar y la tranquilidad de nuestros clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-5">
+        <div class="container text-center mb-5">
+            <h2 class="display-6 fw-bold">Nuestros Servicios</h2>
+            <div class="section-title-sep"></div>
+        </div>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card text-center h-100">
+                        <i class="bi bi-phone-vibrate"></i>
+                        <h4>Acceso Multiplataforma</h4>
+                        <p class="small" style="color: var(--text-gray);">Varias vías de ingreso para la visualización de tu vehículo, como la App Móvil o acceso desde sitio Web.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center h-100">
+                        <i class="bi bi-fuel-pump"></i>
+                        <h4>Optimización de Recursos</h4>
+                        <p class="small" style="color: var(--text-gray);">Planifica rutas controlando el consumo de combustible y evitando trayectos no autorizados.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center h-100">
+                        <i class="bi bi-shield-slash"></i>
+                        <h4>Bloqueo de Motor</h4>
+                        <p class="small" style="color: var(--text-gray);">Bloquea tu vehículo automáticamente desde cualquier distancia con un solo clic.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center h-100">
+                        <i class="bi bi-geo-alt"></i>
+                        <h4>Ubicación en Tiempo Real</h4>
+                        <p class="small" style="color: var(--text-gray);">Acceso constante a la ubicación de tu unidad para no perderla de vista en ningún momento.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center h-100">
+                        <i class="bi bi-headset"></i>
+                        <h4>Soporte 24/7</h4>
+                        <p class="small" style="color: var(--text-gray);">Asistencia técnica permanente para que tu vehículo esté siempre resguardado.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center h-100">
+                        <i class="bi bi-unlock"></i>
+                        <h4>Apertura de Puertas</h4>
+                        <p class="small" style="color: var(--text-gray);">Módulo especial para abrir los seguros de las puertas de manera sencilla desde tu celular.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="plataformas" class="inventory-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">Nuestras Plataformas</h2>
+                <div class="section-title-sep"></div>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="product-card text-center p-4 h-100">
+                        <i class="bi bi-phone" style="font-size: 4rem; color: var(--primary-orange);"></i>
+                        <h3 class="text-white mt-3">App Móvil</h3>
+                        <p style="color: var(--text-gray);">Control total en la palma de tu mano. Disponible para iOS y Android con notificaciones en tiempo real y comandos rápidos.</p>
+                        <a href="https://wa.me/593984400410?text=Hola,%20quiero%20descargar%20la%20App%20Móvil" class="btn btn-outline-warning rounded-pill mt-3">Solicitar App</a>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="product-card text-center p-4 h-100">
+                        <i class="bi bi-laptop" style="font-size: 4rem; color: var(--primary-orange);"></i>
+                        <h3 class="text-white mt-3">Acceso Web</h3>
+                        <p style="color: var(--text-gray);">Plataforma administrativa avanzada para computadoras. Ideal para gestión de flotas, reportes detallados e historial de rutas.</p>
+                        <a href="https://wa.me/593984400410?text=Hola,%20quiero%20acceso%20a%20la%20plataforma%20web" class="btn btn-outline-warning rounded-pill mt-3">Ir a la Web</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold text-white"><span style="color: var(--primary-orange);">EG</span> CONTROL</h2>
+            <p style="color: var(--text-gray);">Soporte: 0984400410 | soporte@egcontrol.com</p>
+            <a href="https://wa.me/593984400410?text=Hola,%20solicito%20una%20demo%20de%20rastreo" class="btn-orange-lg mt-3" target="_blank">Solicitar Demo</a>
+            <p class="small mt-4" style="color: #444;">&copy; 2026 EG CONTROL. Ecuador.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/593984400410?text=Hola,%20quiero%20información%20sobre%20sus%20servicios" class="wa-float" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
